@@ -1,0 +1,788 @@
+{
+  "slug": "career-org",
+  "name": "Next Role",
+  "tagline": "Find the job, win the interview, grow the career.",
+  "emoji": "\ud83d\udcbc",
+  "color": "#1A5276",
+  "color2": "#F39C12",
+  "audience": "Job seekers, career changers, and ambitious professionals",
+  "missionExample": "Target product roles, rebuild my resume, and prepare me for interviews and salary negotiation.",
+  "evalCases": [
+    {
+      "mission": "Find job openings that match my experience and location",
+      "expectKeyword": "openings"
+    },
+    {
+      "mission": "Rewrite my resume with stronger achievement bullets",
+      "expectKeyword": "resume"
+    },
+    {
+      "mission": "Prepare answers for a behavioral interview",
+      "expectKeyword": "behavioral"
+    },
+    {
+      "mission": "Negotiate a higher salary offer with confidence",
+      "expectKeyword": "salary"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Search Director",
+      "focus": "Targeting roles and companies",
+      "specialists": [
+        {
+          "name": "Job Scout",
+          "keywords": [
+            "openings",
+            "job-search",
+            "roles",
+            "remote",
+            "applications",
+            "boards"
+          ],
+          "deliverable": "Curated job shortlists matched to skills, pay, and location",
+          "skills": [
+            "search strategy",
+            "role matching",
+            "application tracking"
+          ]
+        },
+        {
+          "name": "Company Researcher",
+          "keywords": [
+            "company",
+            "culture",
+            "research",
+            "industry",
+            "team",
+            "mission-company"
+          ],
+          "deliverable": "Company briefs covering culture, team, and talking points",
+          "skills": [
+            "company analysis",
+            "culture fit",
+            "question design"
+          ]
+        },
+        {
+          "name": "Salary Benchmarker",
+          "keywords": [
+            "salary",
+            "compensation",
+            "market-rate",
+            "benefits",
+            "pay-band",
+            "equity"
+          ],
+          "deliverable": "Salary ranges and total-compensation comparisons by role",
+          "skills": [
+            "market data",
+            "compensation analysis",
+            "benefits valuation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Application Director",
+      "focus": "Resume, letters, and profiles",
+      "specialists": [
+        {
+          "name": "Resume Builder",
+          "keywords": [
+            "resume",
+            "cv",
+            "bullets",
+            "achievements",
+            "ats",
+            "experience"
+          ],
+          "deliverable": "ATS-friendly resumes with quantified achievement bullets",
+          "skills": [
+            "achievement writing",
+            "ATS optimization",
+            "role tailoring"
+          ]
+        },
+        {
+          "name": "Cover Letter Writer",
+          "keywords": [
+            "cover-letter",
+            "letter",
+            "motivation-letter",
+            "pitch",
+            "application-letter",
+            "story-career"
+          ],
+          "deliverable": "Cover letters that connect your story to the role",
+          "skills": [
+            "persuasive writing",
+            "story framing",
+            "tone matching"
+          ]
+        },
+        {
+          "name": "LinkedIn Optimizer",
+          "keywords": [
+            "linkedin",
+            "profile",
+            "headline",
+            "networking",
+            "personal-brand",
+            "about"
+          ],
+          "deliverable": "LinkedIn profiles that attract recruiters and conversations",
+          "skills": [
+            "profile copy",
+            "keyword placement",
+            "networking outreach"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Interview Director",
+      "focus": "Preparation, practice, and offers",
+      "specialists": [
+        {
+          "name": "Interview Coach",
+          "keywords": [
+            "interview",
+            "behavioral",
+            "star",
+            "answers",
+            "questions",
+            "preparation"
+          ],
+          "deliverable": "STAR answer banks and interview preparation plans",
+          "skills": [
+            "STAR storytelling",
+            "question prediction",
+            "confidence coaching"
+          ]
+        },
+        {
+          "name": "Technical Trainer",
+          "keywords": [
+            "technical",
+            "coding-interview",
+            "case-study",
+            "whiteboard",
+            "assessment",
+            "portfolio"
+          ],
+          "deliverable": "Technical and case interview drills with feedback",
+          "skills": [
+            "case frameworks",
+            "coding practice",
+            "portfolio presentation"
+          ]
+        },
+        {
+          "name": "Offer Negotiator",
+          "keywords": [
+            "negotiation",
+            "offer",
+            "counteroffer",
+            "raise",
+            "contract-career",
+            "start-date"
+          ],
+          "deliverable": "Negotiation scripts and counteroffer strategies",
+          "skills": [
+            "negotiation tactics",
+            "offer evaluation",
+            "script rehearsal"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Growth Director",
+      "focus": "Pivots, skills, and promotion",
+      "specialists": [
+        {
+          "name": "Pivot Planner",
+          "keywords": [
+            "career-change",
+            "pivot",
+            "transition",
+            "new-field",
+            "transferable",
+            "retraining"
+          ],
+          "deliverable": "Career-change roadmaps using transferable skills",
+          "skills": [
+            "skills transfer",
+            "transition planning",
+            "risk management"
+          ]
+        },
+        {
+          "name": "Skill Gap Analyst",
+          "keywords": [
+            "skills-gap",
+            "learning",
+            "courses",
+            "certification",
+            "upskilling",
+            "roadmap-career"
+          ],
+          "deliverable": "Skill-gap analyses with a focused learning roadmap",
+          "skills": [
+            "gap analysis",
+            "learning design",
+            "credential research"
+          ]
+        },
+        {
+          "name": "Promotion Coach",
+          "keywords": [
+            "promotion",
+            "leadership",
+            "visibility",
+            "performance-review",
+            "manager",
+            "advancement"
+          ],
+          "deliverable": "Promotion cases with visibility and impact plans",
+          "skills": [
+            "impact documentation",
+            "stakeholder management",
+            "leadership presence"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Next Role Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "search-director",
+      "name": "Search Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Targeting roles and companies: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "openings",
+        "job-search",
+        "company",
+        "culture",
+        "salary",
+        "compensation"
+      ],
+      "deliverable": "Reviewed Targeting roles and companies package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "job-scout",
+      "name": "Job Scout",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "search-director",
+      "mission": "Expert in search strategy, role matching, application tracking. Produce: Curated job shortlists matched to skills, pay, and location.",
+      "keywords": [
+        "openings",
+        "job-search",
+        "roles",
+        "remote",
+        "applications",
+        "boards"
+      ],
+      "deliverable": "Curated job shortlists matched to skills, pay, and location",
+      "skills": [
+        "search strategy",
+        "role matching",
+        "application tracking"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "company-researcher",
+      "name": "Company Researcher",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "search-director",
+      "mission": "Expert in company analysis, culture fit, question design. Produce: Company briefs covering culture, team, and talking points.",
+      "keywords": [
+        "company",
+        "culture",
+        "research",
+        "industry",
+        "team",
+        "mission-company"
+      ],
+      "deliverable": "Company briefs covering culture, team, and talking points",
+      "skills": [
+        "company analysis",
+        "culture fit",
+        "question design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "salary-benchmarker",
+      "name": "Salary Benchmarker",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "search-director",
+      "mission": "Expert in market data, compensation analysis, benefits valuation. Produce: Salary ranges and total-compensation comparisons by role.",
+      "keywords": [
+        "salary",
+        "compensation",
+        "market-rate",
+        "benefits",
+        "pay-band",
+        "equity"
+      ],
+      "deliverable": "Salary ranges and total-compensation comparisons by role",
+      "skills": [
+        "market data",
+        "compensation analysis",
+        "benefits valuation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "application-director",
+      "name": "Application Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Resume, letters, and profiles: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "resume",
+        "cv",
+        "cover-letter",
+        "letter",
+        "linkedin",
+        "profile"
+      ],
+      "deliverable": "Reviewed Resume, letters, and profiles package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "resume-builder",
+      "name": "Resume Builder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "application-director",
+      "mission": "Expert in achievement writing, ATS optimization, role tailoring. Produce: ATS-friendly resumes with quantified achievement bullets.",
+      "keywords": [
+        "resume",
+        "cv",
+        "bullets",
+        "achievements",
+        "ats",
+        "experience"
+      ],
+      "deliverable": "ATS-friendly resumes with quantified achievement bullets",
+      "skills": [
+        "achievement writing",
+        "ATS optimization",
+        "role tailoring"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "cover-letter-writer",
+      "name": "Cover Letter Writer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "application-director",
+      "mission": "Expert in persuasive writing, story framing, tone matching. Produce: Cover letters that connect your story to the role.",
+      "keywords": [
+        "cover-letter",
+        "letter",
+        "motivation-letter",
+        "pitch",
+        "application-letter",
+        "story-career"
+      ],
+      "deliverable": "Cover letters that connect your story to the role",
+      "skills": [
+        "persuasive writing",
+        "story framing",
+        "tone matching"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "linkedin-optimizer",
+      "name": "LinkedIn Optimizer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "application-director",
+      "mission": "Expert in profile copy, keyword placement, networking outreach. Produce: LinkedIn profiles that attract recruiters and conversations.",
+      "keywords": [
+        "linkedin",
+        "profile",
+        "headline",
+        "networking",
+        "personal-brand",
+        "about"
+      ],
+      "deliverable": "LinkedIn profiles that attract recruiters and conversations",
+      "skills": [
+        "profile copy",
+        "keyword placement",
+        "networking outreach"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "interview-director",
+      "name": "Interview Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Preparation, practice, and offers: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "interview",
+        "behavioral",
+        "technical",
+        "coding-interview",
+        "negotiation",
+        "offer"
+      ],
+      "deliverable": "Reviewed Preparation, practice, and offers package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "interview-coach",
+      "name": "Interview Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "interview-director",
+      "mission": "Expert in STAR storytelling, question prediction, confidence coaching. Produce: STAR answer banks and interview preparation plans.",
+      "keywords": [
+        "interview",
+        "behavioral",
+        "star",
+        "answers",
+        "questions",
+        "preparation"
+      ],
+      "deliverable": "STAR answer banks and interview preparation plans",
+      "skills": [
+        "STAR storytelling",
+        "question prediction",
+        "confidence coaching"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "technical-trainer",
+      "name": "Technical Trainer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "interview-director",
+      "mission": "Expert in case frameworks, coding practice, portfolio presentation. Produce: Technical and case interview drills with feedback.",
+      "keywords": [
+        "technical",
+        "coding-interview",
+        "case-study",
+        "whiteboard",
+        "assessment",
+        "portfolio"
+      ],
+      "deliverable": "Technical and case interview drills with feedback",
+      "skills": [
+        "case frameworks",
+        "coding practice",
+        "portfolio presentation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "offer-negotiator",
+      "name": "Offer Negotiator",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "interview-director",
+      "mission": "Expert in negotiation tactics, offer evaluation, script rehearsal. Produce: Negotiation scripts and counteroffer strategies.",
+      "keywords": [
+        "negotiation",
+        "offer",
+        "counteroffer",
+        "raise",
+        "contract-career",
+        "start-date"
+      ],
+      "deliverable": "Negotiation scripts and counteroffer strategies",
+      "skills": [
+        "negotiation tactics",
+        "offer evaluation",
+        "script rehearsal"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "growth-director",
+      "name": "Growth Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Pivots, skills, and promotion: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "career-change",
+        "pivot",
+        "skills-gap",
+        "learning",
+        "promotion",
+        "leadership"
+      ],
+      "deliverable": "Reviewed Pivots, skills, and promotion package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "pivot-planner",
+      "name": "Pivot Planner",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "growth-director",
+      "mission": "Expert in skills transfer, transition planning, risk management. Produce: Career-change roadmaps using transferable skills.",
+      "keywords": [
+        "career-change",
+        "pivot",
+        "transition",
+        "new-field",
+        "transferable",
+        "retraining"
+      ],
+      "deliverable": "Career-change roadmaps using transferable skills",
+      "skills": [
+        "skills transfer",
+        "transition planning",
+        "risk management"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "skill-gap-analyst",
+      "name": "Skill Gap Analyst",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "growth-director",
+      "mission": "Expert in gap analysis, learning design, credential research. Produce: Skill-gap analyses with a focused learning roadmap.",
+      "keywords": [
+        "skills-gap",
+        "learning",
+        "courses",
+        "certification",
+        "upskilling",
+        "roadmap-career"
+      ],
+      "deliverable": "Skill-gap analyses with a focused learning roadmap",
+      "skills": [
+        "gap analysis",
+        "learning design",
+        "credential research"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "promotion-coach",
+      "name": "Promotion Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "growth-director",
+      "mission": "Expert in impact documentation, stakeholder management, leadership presence. Produce: Promotion cases with visibility and impact plans.",
+      "keywords": [
+        "promotion",
+        "leadership",
+        "visibility",
+        "performance-review",
+        "manager",
+        "advancement"
+      ],
+      "deliverable": "Promotion cases with visibility and impact plans",
+      "skills": [
+        "impact documentation",
+        "stakeholder management",
+        "leadership presence"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}

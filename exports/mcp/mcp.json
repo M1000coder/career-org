@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "career-org": {
+      "command": "node",
+      "args": [
+        "exports/mcp/server.mjs"
+      ]
+    }
+  }
+}
