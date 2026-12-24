@@ -2,7 +2,10 @@
 
 ![Next Role hero](assets/hero.svg)
 
-**Find the job, win the interview, grow the career.**
+**Turn “help me find a job” into a routed plan: targeting, applications, interviews, growth.**
+
+> Proof: 19 named agents (Job Scout to Offer Negotiator) with a Verifier, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
